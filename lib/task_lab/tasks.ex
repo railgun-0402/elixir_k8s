@@ -59,6 +59,6 @@ defmodule TaskLab.Tasks do
       {:ok, %{task: task}} -> {:ok, task}
       {:error, :task, reason, _} -> {:error, reason}
       {:error, :history, changeset, _} -> {:error, changeset}
-      end
+    end
   end
 end
